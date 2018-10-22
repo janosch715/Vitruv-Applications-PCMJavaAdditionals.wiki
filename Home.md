@@ -10,7 +10,16 @@ This repository contains multiple PCM-Java application projects for integrating 
 
 The setup for executing projects in this repository is complicated, because multiple projects in this repository as well as their dependencies are not well maintained and contain build errors as well as flaky tests.
 
-The eclipse version Oxygen.3a Release (4.7.3a) is used, and the following images show which projects must be loaded and which not.
+The eclipse version Oxygen.3a Release (4.7.3a) is used.
+
+The following plugins must be installed from their update sites.
+
+- Instrumentation Record Language - https://build.se.informatik.uni-kiel.de/eus/mdm/snapshot/
+- Palladio - https://sdqweb.ipd.kit.edu/eclipse/palladiosimulator/releases/1.1.0/
+- JaMoPP - http://update.jamopp.org/trunk/
+- Vitruv - http://vitruv.tools/updatesite/nightly
+
+The following images show which project sources must be loaded and which not.
 
 https://svnserver.informatik.kit.edu/i43/svn/code/SoMoX/Addons/EJBmox
 
