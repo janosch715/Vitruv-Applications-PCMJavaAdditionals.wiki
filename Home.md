@@ -21,19 +21,19 @@ The following plugins must be installed from their update sites.
 
 The following images show which project sources must be loaded and which not.
 
-https://svnserver.informatik.kit.edu/i43/svn/code/SoMoX/Addons/EJBmox
+From https://svnserver.informatik.kit.edu/i43/svn/code/SoMoX/Addons/EJBmox
 
 ![Classes](Setup/EJBMox.png)
 
-https://github.com/janosch715/SoMoXWithJaMoPP.git
+From https://github.com/janosch715/SoMoXWithJaMoPP.git
 
 ![Classes](Setup/SoMoXWithJaMoPP.png)
 
-https://github.com/janosch715/Vitruv-Applications-ComponentBasedSystems.git
+From https://github.com/janosch715/Vitruv-Applications-ComponentBasedSystems.git
 
 ![Classes](Setup/Vitruv-Applications-ComponentBasedSystems.png)
 
-https://github.com/janosch715/Vitruv-Applications-PCMJavaAdditionals.git on branch `seff-parameter-estimation`.
+From https://github.com/janosch715/Vitruv-Applications-PCMJavaAdditionals.git on branch `seff-parameter-estimation`.
 
 ![Classes](Setup/Vitruv-Applications-PCMJavaAdditionals.png)
 
